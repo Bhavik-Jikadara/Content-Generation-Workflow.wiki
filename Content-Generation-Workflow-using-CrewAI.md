@@ -20,13 +20,6 @@ To complete this project, you should understand Python programming, data manipul
 - Check out  [CrewAI](https://docs.crewai.com/)
 - Project code [GitHub](https://github.com/Bhavik-Jikadara/Content-Generation-Workflow.git)
 
-### Follow:
-* Linkedin Link: https://www.linkedin.com/in/bhavikjikadara
-* Github Link: https://github.com/Bhavik-Jikadara
-* Facebook Link: https://www.facebook.com/Bhavikjikadara07
-* Instagram Link: https://www.instagram.com/bhavikjikadara/
-* twitter Link: https://twitter.com/BhavikJikadara1
-
 ###  Subscribe
 * https://www.youtube.com/channel/UC7Bp_sYQmAryrrPqvUp6PwQ
 
